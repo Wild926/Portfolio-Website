@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/220e098da8.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/logo 2.png" class="logo">
+                <ul id="side-menu" class="side-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><i class="fa-solid fa-xmark" id="close-menu"></i></li>
+                    
+                </ul>
+                <i class="fa-solid fa-bars" id="open-menu"></i>
+            </nav>
+            <div class="header-text">
+                <p>Front End Developer</p>
+                <h1>Hi, I'm <span>William</span> Wild<br> from the UK</h1>
+            </div>
+        </div>
+    </div>
+
+<!---------------about-------------------->
+
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/profile pick.jpg">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>I'm a front-end developer with a strong eye for design and a focus on building clean, responsive, and accessible web interfaces. 
+                       I’ve developed a range of personal projects, including this portfolio site, applying modern technologies of HTML, CSS, JavaScript. 
+                       I’m driven by curiosity and a love for problem-solving, I’m excited to bring that energy to a forward-thinking team that values great user experiences.</p>
+
+                       <div class="tab-titles">
+                          <p class="tab-links active-link" data-tab="skills">Skills</p>
+                          <p class="tab-links" data-tab="stack">Stack</p>
+                          <p class="tab-links" data-tab="characteristics">Characteristics</p>
+                       </div>
+                       <div class="tab-content active-tab" id="skills">
+                        <ul>
+                            <li><span>Development</span><br>Web & App Development</li>
+                            <li><span>Design</span><br>Designing web/app interfaces</li>
+                            <li><span>Illustration</span><br>Photoshop and Adobe suite</li>
+                        </ul>
+                       </div>
+
+                       <div class="tab-content" id="stack">
+                        <ul>
+                            <li><span>HTML</span><br>HTML5</li>
+                            <li><span>CSS</span><br>Flexbox, Grid, CSS 3</li>
+                            <li><span>Javascript</span><br>ECMAScript 2023</li>
+                        </ul>
+                       </div>
+
+                       <div class="tab-content" id="characteristics">
+                        <ul>
+                            <li><span>Attention to detail</span><br>Fine eye for small details and inconsistencies</li>
+                            <li><span>Problem Solving</span><br>Debugging issues efficiently and critical thinking</li>
+                            <li><span>Adaptability & Curiosity</span><br>Willingness to learn new tools, frameworks, and industry best practices.</li>
+                        </ul>
+                       </div>
+                       
+                </div>
+            </div>
+        </div>
+    </div>
+    <!---------------services-------------------->
+
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-brands fa-app-store"></i>
+                    <h2>Web Development</h2>
+                    <p>Creating, building, and maintaining websites and web applications.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-crop"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>Design user interfaces and user experiences for digital products including websites and apps</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>Planning, creation, and arrangement of content on a website to make it accessible and user-friendly.</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!---------------portfolio-------------------->
+
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/weather-app-img.png">
+                    <div class="layer">
+                        <h3>Weather App</h3>
+                        <p>Live weather data via OpenWeather API—displays temperature, humidity, wind speed in a clean UI using JavaScript.</p>
+                        <a href="https://wild926.github.io/Weather-App/" target="_blank"><i class="fa-solid fa-link"></i></a>
+                        <p><a href="https://github.com/wild926/Weather-App" target="_blank" class="code-btn"> View Code</a></p>
+                    </div>
+                </div>
+                 <div class="work">
+                    <img src="images/todo-app-img.png">
+                     <div class="layer">
+                        <h3>To do list App</h3>
+                        <p>Manage your daily tasks efficiently with this interactive To-Do List App. Add, mark as complete, and delete tasks using a clean, user-friendly interface built with HTML, CSS, and JavaScript. The app demonstrates DOM manipulation, event handling, and dynamic updates in real-time</p>
+                        <a href="https://wild926.github.io/To-do-list-App/" target="_blank"><i class="fa-solid fa-link"></i></a>
+                         <p><a href="https://github.com/Wild926/To-do-list-App" target="_blank" class="code-btn"> View Code</a></p>
+                    </div>
+                </div>
+                 <div class="work">
+                    <img src="images/portfolio-website-img.png">
+                     <div class="layer">
+                        <h3>Portfolio Website</h3>
+                        <p>My personal portfolio showcasing my projects, skills, and design approach. Built with HTML, CSS, and JavaScript, it demonstrates responsive design, interactive features, and clean UX/UI.</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See more</a>
+        </div>
+    </div>
+    <!---------------contact-------------------->
+
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p> <i class="fa-solid fa-paper-plane"></i>williamwild10@gmail.com</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="images/my-cv.pdf" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form  action="https://formspree.io/f/movwnlpp" method="POST">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="text" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Made with <i class="fa-solid fa-heart"></i> by William Wild</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
